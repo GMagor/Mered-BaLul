@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="b"><path id="p" d="M256 168c92 0 158 96 172 212 8 66 6 132 6 132H78s-2-66 6-132c14-116 80-212 172-212z"/></clipPath>
+  </defs>
+  <path fill="#b9301f" d="M0 0h512v512H0z"/>
+  <path fill="#a62818" d="M0 0h64v512H0zM128 0h64v512h-64zM256 0h64v512h-64zM384 0h64v512h-64z"/>
+  <circle cx="256" cy="290" r="226" fill="#f3c64f"/>
+  <!-- body -->
+  <path fill="#fffaf0" d="M256 168c92 0 158 96 172 212 8 66 6 132 6 132H78s-2-66 6-132c14-116 80-212 172-212z"/>
+  <g clip-path="url(#b)">
+    <ellipse cx="350" cy="480" rx="190" ry="120" fill="#ecd9c6"/>
+    <g fill="#d9a684"><circle cx="140" cy="452" r="15"/><circle cx="196" cy="490" r="15"/><circle cx="372" cy="452" r="15"/><circle cx="318" cy="492" r="15"/></g>
+  </g>
+  <!-- flowerpot hat -->
+  <path fill="#c9552e" d="M168 178h176l-26-122H194z"/>
+  <path fill="#a5401f" d="M284 178h60l-26-122h-44z"/>
+  <rect x="146" y="150" width="220" height="46" rx="14" fill="#e07347"/>
+  <path fill="#c9552e" d="M290 150h62a14 14 0 0 1 14 14v18a14 14 0 0 1-14 14h-56z"/>
+  <!-- sprout -->
+  <path d="M256 58V34" stroke="#2f6b34" stroke-width="12" stroke-linecap="round"/>
+  <path fill="#7fbf4d" d="M256 42c-10-30-40-36-66-26 10 26 36 38 66 26z"/><path fill="#4f9d45" d="M256 42c10-30 40-36 66-26-10 26-36 38-66 26z"/>
+  <!-- sleepy face -->
+  <g fill="none" stroke="#3a1710" stroke-width="15" stroke-linecap="round"><path d="M148 290q32 34 64 0M300 290q32 34 64 0"/></g>
+  <ellipse cx="136" cy="348" rx="28" ry="18" fill="#f5a59c"/><ellipse cx="376" cy="348" rx="28" ry="18" fill="#f5a59c"/>
+  <ellipse cx="256" cy="428" rx="22" ry="32" fill="#d8261c"/>
+  <path fill="#f08a1d" d="M204 326q52-30 104 0l-52 78z"/><path fill="#c9620f" d="M214 342h84l-42 62z"/>
+  <!-- corn kernel on the beak -->
+  <path fill="#c9720f" d="M256 296c26 0 34 22 30 38-4 14-16 20-30 20s-26-6-30-20c-4-16 4-38 30-38z"/>
+  <path fill="#ffe54a" d="M256 300c20 0 27 17 24 30-3 11-13 15-24 15s-21-4-24-15c-3-13 4-30 24-30z"/>
+</svg>
